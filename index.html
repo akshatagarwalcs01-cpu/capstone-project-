@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<!-- Lab 5 Capstone | Akshat Agarwal | Roll No. 2601730260 | B.Tech CS AIML, Section B | K.R. Mangalam University | Faculty: Gaurav Sir -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wanderly – curated tour packages, itineraries and travel inquiries.">
+  <title>Wanderly Travel Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <a href="#top" class="brand">
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>
+      Wanderly
+    </a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#itinerary">Itinerary</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#inquiry">Inquiry</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO BANNER ===== -->
+    <section class="hero" id="top">
+      <div class="hero-content">
+        <h1>Your next trip, planned end to end.</h1>
+        <p>Flights, stays and guided days bundled into packages for 4 to 10 nights.</p>
+        <a href="#packages" class="btn">Browse packages</a>
+      </div>
+    </section>
+
+    <!-- ===== TOUR PACKAGES (Grid + Filters) ===== -->
+    <section class="section" id="packages">
+      <h2>Tour packages</h2>
+      <div class="packages-layout">
+        <aside class="filters" aria-label="Package filters">
+          <h3>Filter</h3>
+          <form>
+            <fieldset>
+              <legend>Type</legend>
+              <label><input type="checkbox" checked> Beach</label>
+              <label><input type="checkbox" checked> Mountain</label>
+              <label><input type="checkbox" checked> City</label>
+            </fieldset>
+            <label for="budget">Max budget</label>
+            <select id="budget">
+              <option>Any</option>
+              <option>Under $1,000</option>
+              <option>$1,000 – $2,000</option>
+              <option>Above $2,000</option>
+            </select>
+          </form>
+        </aside>
+
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/bali.svg" alt="Sunset over a tropical beach in Bali" loading="lazy">
+            <div class="card-body">
+              <h3>Bali Escape</h3>
+              <p>7 nights · villas, temples and surf lessons.</p>
+              <p class="price">$1,150 <span>per person</span></p>
+              <a href="#inquiry" class="btn btn-small">Enquire</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/swiss.svg" alt="Snow-capped Swiss Alps above green valley" loading="lazy">
+            <div class="card-body">
+              <h3>Swiss Alps Rail</h3>
+              <p>6 nights · scenic trains and lakeside towns.</p>
+              <p class="price">$2,300 <span>per person</span></p>
+              <a href="#inquiry" class="btn btn-small">Enquire</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/dubai.svg" alt="Dubai skyline at dusk" loading="lazy">
+            <div class="card-body">
+              <h3>Dubai Weekender</h3>
+              <p>4 nights · skyline views and desert safari.</p>
+              <p class="price">$890 <span>per person</span></p>
+              <a href="#inquiry" class="btn btn-small">Enquire</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/paris.svg" alt="Eiffel Tower silhouette against a purple sky" loading="lazy">
+            <div class="card-body">
+              <h3>Paris in Five Days</h3>
+              <p>5 nights · museums, cafés and a Seine cruise.</p>
+              <p class="price">$1,480 <span>per person</span></p>
+              <a href="#inquiry" class="btn btn-small">Enquire</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ITINERARY (accordion with <details>) ===== -->
+    <section class="section alt" id="itinerary">
+      <h2>Sample itinerary: Bali Escape</h2>
+      <div class="accordion">
+        <details open>
+          <summary>Day 1 – Arrival and Seminyak</summary>
+          <p>Airport pickup, check in to the villa and sunset dinner on the beach.</p>
+        </details>
+        <details>
+          <summary>Day 2 – Ubud temples and rice terraces</summary>
+          <p>Guided visit to Tirta Empul, Tegallalang terraces and a cooking class.</p>
+        </details>
+        <details>
+          <summary>Day 3 – Surf and spa</summary>
+          <p>Morning surf lesson in Canggu followed by a traditional Balinese massage.</p>
+        </details>
+        <details>
+          <summary>Day 4 – Nusa Penida day trip</summary>
+          <p>Fast boat to Kelingking Beach and snorkelling with manta rays.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section" id="reviews">
+      <h2>Traveller reviews</h2>
+      <div class="review-grid">
+        <blockquote class="review">
+          <p>Every transfer was on time and the Ubud guide knew all the quiet spots.</p>
+          <footer>Aisha K., Bali Escape</footer>
+        </blockquote>
+        <blockquote class="review">
+          <p>The rail pass plan made the Alps simple. We changed one hotel and they sorted it in an hour.</p>
+          <footer>Rohan M., Swiss Alps Rail</footer>
+        </blockquote>
+        <blockquote class="review">
+          <p>Good value for four nights. The desert safari was the highlight.</p>
+          <footer>Meera S., Dubai Weekender</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ===== INQUIRY FORM ===== -->
+    <section class="section alt" id="inquiry">
+      <h2>Send an inquiry</h2>
+      <form class="inquiry-form" action="#" method="post">
+        <div class="form-row">
+          <div>
+            <label for="fullname">Full name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Jane Doe" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="package">Package</label>
+            <select id="package" name="package" required>
+              <option value="">Choose a package</option>
+              <option>Bali Escape</option>
+              <option>Swiss Alps Rail</option>
+              <option>Dubai Weekender</option>
+              <option>Paris in Five Days</option>
+            </select>
+          </div>
+          <div>
+            <label for="travellers">Travellers</label>
+            <input type="number" id="travellers" name="travellers" min="1" max="12" value="2" required>
+          </div>
+        </div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Preferred dates, special requests…"></textarea>
+        <button type="submit" class="btn">Send inquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Wanderly Travel Agency · Student project by Akshat Agarwal (2601730260)</p>
+      <ul class="footer-links">
+        <li><a href="mailto:hello@wanderly.example">hello@wanderly.example</a></li>
+        <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+      </ul>
+      <ul class="social">
+        <li><a href="#" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6c0-1 .5-1.5 1.5-1.5H17V1h-3c-3 0-4.5 2-4.5 4.5V8H7v3.5h2.5V23H14V11.5h2.8L17.5 8z"/></svg></a></li>
+        <li><a href="#" aria-label="X (Twitter)"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2h3.3l-7.2 8.3L23 22h-6.7l-5.2-6.8L5 22H1.7l7.7-8.8L1 2h6.8l4.7 6.2zm-1.2 18h1.8L7 3.9H5.1z"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
